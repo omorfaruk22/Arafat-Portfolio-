@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import ScrollProgress from "@/components/ScrollProgress";
 import BackToTop from "@/components/BackToTop";
 
-const siteUrl = "https://arafat-rahman-portfolio.vercel.app";
+const siteUrl = "https://arafat-rahman-portfolio-omorfaruk22571-1586.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
